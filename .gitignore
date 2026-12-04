@@ -1,0 +1,40 @@
+### Java / Gradle (backend) ###
+.gradle/
+build/
+bin/
+out/
+!**/gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### IDE ###
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.settings/
+.classpath
+.factorypath
+.project
+.springBeans
+.sts4-cache
+.apt_generated
+.openidea/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### Node / frontend ###
+frontend/node_modules/
+frontend/dist/
+frontend/*.local
+frontend/.vite/
+
+HELP.md
