@@ -16,8 +16,6 @@ import org.springframework.web.bind.annotation.RequestParam;
 /**
  * HTTP contract for the exchange-rate endpoints.
  *
- * <p>All routing and OpenAPI documentation lives here so the controller can stay focused on
- * delegating to the service layer.</p>
  */
 @RequestMapping("/api/exchange-rates")
 @Tag(name = "Exchange Rates", description = "Fetch the latest exchange rates and convert amounts between currencies.")
